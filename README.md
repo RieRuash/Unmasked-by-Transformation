@@ -1,10 +1,8 @@
 # Unmasked by Transformation
 
-This repository currently provides the implementation of our G2TA 
-framework, originally introduced in our CSCML 2025 paper.
+This repository currently provides only the implementation for our G2TA framework, originally introduced in our CSCML 2025 paper.
 
-Additional implementations of extensions and related frameworks 
-will be made available in future releases.
+**Additional implementations** of extensions and related frameworks **will** be made available in future releases or upon request.
 
 ## Reference
 
